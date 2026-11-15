@@ -157,8 +157,24 @@
   border-radius: 8px;
 }
 
-/* Meetup History */
+.meetup-group {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border: 3px solid;
+  border-radius: 12px;
+}
 
+/* Beginner */
+.meetup-group.beginner {
+  border-color: #b9dce8;
+}
+
+/* Intermediate */
+.meetup-group.intermediate {
+  border-color: #cbd8c8;
+}
+
+/* Meetup History */
 .history-list {
   display: flex;
   flex-direction: column;

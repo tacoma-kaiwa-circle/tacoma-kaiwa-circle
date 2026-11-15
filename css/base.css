@@ -12,6 +12,10 @@
   --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
   --content-width: 960px;
+
+  /* Meetup levels */
+  --color-beginner-border: #b9dce8;
+  --color-intermediate-border: #cbd8c8;
 }
 
 * {
