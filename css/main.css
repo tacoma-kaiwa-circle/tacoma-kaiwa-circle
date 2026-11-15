@@ -156,3 +156,82 @@
   flex-shrink: 0;
   border-radius: 8px;
 }
+
+/* Meetup History */
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.history-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  color: inherit;
+  text-decoration: none;
+  background: #fff;
+  border: 1px solid #e5dfd3;
+  border-radius: 12px;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.history-item:hover {
+  background: #f9f7f2;
+  transform: translateY(-2px);
+}
+
+.history-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.history-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.history-number {
+  font-weight: 700;
+  color: #58745d;
+}
+
+.history-level {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  font-size: 0.75rem;
+  border-radius: 20px;
+  background: #e8eee7;
+  color: #58745d;
+}
+
+.history-date {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+.history-arrow {
+  color: #777;
+  flex-shrink: 0;
+}
+
+/* Report */
+.report-figure {
+  margin: 2rem 0;
+  text-align: left;
+}
+
+.report-figure figcaption {
+  margin-top: 0.75rem;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.report-figure figcaption p {
+  margin-top: 0.4rem;
+}
