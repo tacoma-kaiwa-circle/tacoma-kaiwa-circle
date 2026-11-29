@@ -164,14 +164,12 @@
   border-radius: 12px;
 }
 
-/* Beginner */
 .meetup-group.beginner {
-  border-color: #b9dce8;
+  border-color: var(--color-beginner-border);
 }
 
-/* Intermediate */
 .meetup-group.intermediate {
-  border-color: #cbd8c8;
+  border-color: var(--color-intermediate-border);
 }
 
 /* Meetup History */
@@ -214,7 +212,6 @@
 
 .history-number {
   font-weight: 700;
-  color: #58745d;
 }
 
 .history-level {
@@ -222,8 +219,6 @@
   padding: 0.2rem 0.6rem;
   font-size: 0.75rem;
   border-radius: 20px;
-  background: #e8eee7;
-  color: #58745d;
 }
 
 .history-date {
@@ -234,6 +229,24 @@
 .history-arrow {
   color: #777;
   flex-shrink: 0;
+}
+
+.history-item.beginner .history-number {
+  color: var(--color-blue-dark);
+}
+
+.history-item.beginner .history-level {
+  background: var(--color-beginner-border);
+  color: var(--color-blue-dark);
+}
+
+.history-item.intermediate .history-number {
+  color: var(--color-green-dark);
+}
+
+.history-item.intermediate .history-level {
+  background: var(--color-intermediate-border);
+  color: var(--color-green-dark);
 }
 
 /* Report */
